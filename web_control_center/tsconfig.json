@@ -1,0 +1,1 @@
+{ "compilerOptions": { "target": "ES2019", "lib": ["ES2019", "DOM"], "strict": true, "module": "es2020", "outDir": "." }, "files": ["fault_locator_hmi.ts"] }

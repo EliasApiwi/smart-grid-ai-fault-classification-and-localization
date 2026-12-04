@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.10)
+project(traveling_wave_relay LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(traveling_wave_relay traveling_wave_relay.cpp)
+target_compile_options(traveling_wave_relay PRIVATE -O2 -Wall -Wextra)
+enable_testing()
+add_test(NAME relay_self_test COMMAND traveling_wave_relay)

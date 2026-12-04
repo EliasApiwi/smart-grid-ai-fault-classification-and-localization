@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Transmission Control Center | 225 kV Line A-B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">TRANSMISSION CONTROL CENTER <span>225 kV Line A-B | 100 km | 50 Hz</span></div>
+  <div id="clock">--:--:--</div>
+  <div id="status" class="pill ok">SYSTEM NORMAL</div>
+</header>
+<main>
+  <section class="card corridor">
+    <h2>LINE CORRIDOR / FAULT LOCATOR</h2>
+    <svg id="corridor" viewBox="0 0 1000 220" preserveAspectRatio="none"></svg>
+  </section>
+  <section class="card"><h2>BREAKER POLES (ANSI 79)</h2><div id="poles"></div><div id="ar-state" class="small">AR READY</div></section>
+  <section class="card"><h2>DB4 WAVELET ENERGY</h2><div id="bars"></div></section>
+  <section class="card"><h2>AI DIAGNOSTICS</h2><div id="diag"></div></section>
+  <section class="card"><h2>EVENT LOG</h2><ul id="log"></ul></section>
+</main>
+<footer>
+  <button id="btn-fault">Simulate AG fault @ 64.2 km</button>
+  <button id="btn-reset">Reset</button>
+</footer>
+<script src="fault_locator_hmi.js"></script>
+</body>
+</html>
