@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile and run the C++17 relay self-test
+        run: |
+          cd cpp_protection_ied
+          g++ -std=c++17 -O2 -Wall -Wextra traveling_wave_relay.cpp -o relay
+          ./relay
+      - name: Byte-compile the Python AI pipeline
+        run: python -m compileall -q python_ai_localization

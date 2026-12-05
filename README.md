@@ -1,3 +1,5 @@
+[![CI](https://github.com/iliasskjaja/smart-grid-ai-fault-classification-and-localization/actions/workflows/ci.yml/badge.svg)](https://github.com/iliasskjaja/smart-grid-ai-fault-classification-and-localization/actions/workflows/ci.yml)
+
 ![Single-line diagram and 6-language architecture](assets/smart_grid_ai_dfr_single_line.png)
 ![DFR oscillogram with db4 wavelet detail](assets/three_phase_fault_oscillogram_dwt.png)
 ![Fault classification confusion matrix](assets/fault_classification_confusion_matrix.png)
