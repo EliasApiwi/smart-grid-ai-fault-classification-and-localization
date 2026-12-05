@@ -120,3 +120,12 @@ The HMI runs on a simulated feed (scenario values for the wavelet bars and confi
 fpga_dfr_acquisition/   cpp_protection_ied/   plc_auto_recloser/
 matlab_line_transients/ python_ai_localization/ web_control_center/ assets/
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student. This is a simulation and teaching project, not a certified engineering tool.
+
+## Write-ups
+
+- [Designing an ANSI 21 Distance Relay in C++17](https://iliasskjaja.github.io/articles/ansi21-distance-relay-cpp17.html)
+- [Traveling-Wave Fault Location: from Physics to a Machine Learning Pipeline](https://iliasskjaja.github.io/articles/traveling-wave-fault-location.html)
